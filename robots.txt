@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://u888.tur.br/sitemap.xml
+Sitemap: https://u888oficial.net/sitemap.xml
